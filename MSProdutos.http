@@ -1,0 +1,6 @@
+@MSProdutos_HostAddress = http://localhost:5291
+
+GET {{MSProdutos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
